@@ -4,3 +4,6 @@
 
 /.vs
 /ASPNETMVCStudent/.vs/ASPNETMVCStudent.slnx
+/ASPNETWebAppMVCStudentApp/.vs/ASPNETWebAppMVCStudentApp.slnx
+/ASPNETWebAppMVCStudentApp/bin
+/ASPNETWebAppMVCStudentApp/obj/Debug
